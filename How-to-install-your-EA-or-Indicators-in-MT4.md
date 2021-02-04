@@ -1,0 +1,18 @@
+To Install your EA or Custom Indicators Into your MT4 Data Folder, be sure to follow these steps :
+
+* Open your MT4, goto Menu "File" then submenu "Open Data Folder".
+* After you click submenu "Open Data Folder" there will be a windows explorer appears. Here is the Data Folder of your MT4.
+* In this folder you will find a folder named "MQL4", click on it.
+
+If you want to copy your EA:
+* Inside the "MQL4" folder there will be a folder named "Experts", click on this folder.
+* After you are in the "Experts" folder, you can copy the Expert Advisor files into this folder.
+
+If you want to copy your Indicator:
+* Inside the "MQL4" folder there will be a folder named "Indicators", click on this folder.
+* After you are in the "Indicators" folder, you can copy the Indicator files into this folder.
+
+Lastly :
+* After you copy the EA/Indicator files into "Experts"/"Indicators" folder, close your MT4, and then open again your MT4.
+
+* Now you can see your EA or Indicator in the Navigator window.
